@@ -13,7 +13,7 @@
     "typecheck:mobile": "moon run mobile:typecheck"
   },
   "devDependencies": {
-    "@moonrepo/cli": "^2.1.1"
+    "@moonrepo/cli": "^2.6.8"
   },
   "workspaces": [
     "apps/*",

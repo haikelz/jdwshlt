@@ -1,0 +1,27 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Terjadi gangguan"
+  description="Jadwal Sholat sedang mengalami gangguan. Silakan coba lagi."
+  path="/500"
+  noindex
+  noCanonical
+>
+  <main class="mx-auto flex min-h-[70vh] flex-col items-center justify-center px-4 text-center">
+    <p class="text-sm text-muted-foreground">Kesalahan server</p>
+    <h1 class="mt-2 text-xl font-semibold tracking-tight">
+      Terjadi gangguan
+    </h1>
+    <p class="mt-2 text-muted-foreground">
+      Jadwal Sholat sedang mengalami gangguan. Silakan coba lagi.
+    </p>
+    <a
+      class="mt-6 inline-flex min-h-11 items-center justify-center rounded-md bg-primary px-4 text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+      href="/"
+    >
+      Kembali ke jadwal sholat
+    </a>
+  </main>
+</BaseLayout>
