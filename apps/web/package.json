@@ -52,6 +52,6 @@
     "astro-og-canvas": "^0.13.3",
     "canvaskit-wasm": "^0.42.0",
     "cypress": "^16.5.0",
-    "typescript": "7.0.2"
+    "typescript": "6.0.3"
   }
 }
