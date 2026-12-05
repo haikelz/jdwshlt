@@ -126,11 +126,9 @@ no API key, $0).
 
 Read `.agents/general.md` and `.agents/preferences.md` for every task. Then select the smallest matching context profile below. Do not read every installed companion by default. Precedence follows `.agents/general.md` §2: repository-local instructions win, then the `haikel-*` owner profile, then the other guidelines.
 
-**Tutor mode is on.** Read `.agents/guidelines/tutor.md` before every task. It decides who writes the code and overrides the change-work rules in `.agents/general.md` §3; the other guidelines still decide what good code looks like.
-
 - **Repository setup, documentation, planning, CI, or process:** `.agents/harness.md`.
 - **JavaScript or TypeScript language/library work:** `.agents/guidelines/javascript-typescript.md` and `.agents/guidelines/haikel-javascript-typescript.md`.
-- **Next.js UI or application work:** `.agents/guidelines/javascript-typescript.md`, `.agents/guidelines/haikel-javascript-typescript.md`, and `.agents/guidelines/nextjs.md`.
+- **Astro UI or application work:** `.agents/guidelines/javascript-typescript.md`, `.agents/guidelines/haikel-javascript-typescript.md`, and `.agents/guidelines/astro.md`.
 - **Container, Compose, delivery, or runtime work:** `.agents/guidelines/docker.md`; add an application profile only when its build or runtime behavior also changes.
 - **UI, styling, theming, or design-system work:** `.agents/guidelines/design-system.md`; its §1 decides whether ReUI applies (from-scratch projects where the owner mentions it) or the existing system stays (handover projects). Add the framework profile only when its code also changes.
 - **Cross-cutting work:** use the union of only the affected profiles and state why each additional document is needed.
@@ -140,8 +138,8 @@ Read `.agents/general.md` and `.agents/preferences.md` for every task. Then sele
 Match the changed path first, then use only that workspace's applicable profile.
 
 - `.moon/cache/schemas/**`: javascript-typescript.
+- `apps/mobile/**`: javascript-typescript, design-system.
+- `apps/web/**`: javascript-typescript, astro, design-system, docker.
 - `packages/core/**`: javascript-typescript.
 - `packages/typescript-config/**`: javascript-typescript.
-- `apps/mobile/**`: javascript-typescript, design-system.
-- `apps/web/**`: javascript-typescript, design-system.
 <!-- AI-GUIDELINES:END -->

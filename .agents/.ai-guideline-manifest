@@ -1,18 +1,15 @@
 # ai-guideline installer manifest v2
-# workspace graft/apps/jadwal-sholat: javascript-typescript nextjs docker
 # workspace .moon/cache/schemas: javascript-typescript
+# workspace apps/mobile: javascript-typescript design-system
+# workspace apps/web: javascript-typescript astro design-system docker
 # workspace .: javascript-typescript
 # workspace packages/core: javascript-typescript
-# workspace packages/eslint-config: javascript-typescript
 # workspace packages/typescript-config: javascript-typescript
-# workspace apps/jadwal-sholat: javascript-typescript nextjs design-system docker
-# workspace apps/mobile: javascript-typescript design-system
-general.md 4f2d6fdb6ca10c62308b184fbb8023d8343640c309d285828da74e0f2f05240d
-preferences.md 4cde13acecabe2040856aa7ef47f12dde5134e61aba94c8b15604d8c8604a1fb
+general.md d855144b0a2a8e7554edd5c0de355a7258119def1f330e4030de22414bf9a9c7
+preferences.md bc0b966463081485cf45e7f5c720a8a27e43c85ac786fd2cee90058133d9e6bb
 harness.md 5f003edf4a8a16632150346fbe3bb8a5d60e2092f9a26e10d9e6175bd3ba6d26
-guidelines/javascript-typescript.md ed2855655b927b5910de153750f27839e869eed96cd9e3a8e1e6abb2034d4f6a
-guidelines/haikel-javascript-typescript.md 81d462148134e12aaf89c2a964b200ec99a1aa018c2483494e4a1721eb01f07b
-guidelines/nextjs.md 0ab356827e17214c877d3c2ba7f6738f1b7bacfa92855cc99af84d78c5b008a1
+guidelines/javascript-typescript.md 7bc524e1145ac3b1396c3af54cfa593ec8296c8015438e03b06a2776eef70bc8
+guidelines/haikel-javascript-typescript.md d525a0afb7e4c8c465f3412fb76d9cb0cafcb187ad0b479d749caf6585267d28
+guidelines/astro.md 6d03a268a0174f58bfd8212fa0e32e5a9410c971858bd3aee2baec3584d9ede5
 guidelines/docker.md 34b211b5c06981db09794be451ecf8614323ac1f1076eb51e3cf8edf30562fca
 guidelines/design-system.md 27fc7d8fdf9b8847d0a137425d3c83503032e3ff8178619ea71c9e68cf0c7381
-guidelines/tutor.md 23bf73757af8f7c510165a4993817793dc796965728b526ab635b54b445eeb27
