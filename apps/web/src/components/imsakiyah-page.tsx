@@ -25,7 +25,7 @@ import {
 import { Skeleton } from "@/components/ui/skeleton";
 import { useFetch, useGeolocation, useIsMounted, useNow } from "@/hooks";
 import type { JadwalSholatProps } from "@/interfaces";
-import { getDateParts } from "@/lib/utils/date-parts";
+import { getDateParts } from "@jadwal-sholat/core/dates";
 import { env } from "@/lib/utils/public-env";
 import useGlobalStore from "@/store";
 import { prayerMonthUrl } from "@jadwal-sholat/core/api";

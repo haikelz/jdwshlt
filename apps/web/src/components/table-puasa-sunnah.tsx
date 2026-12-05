@@ -8,8 +8,8 @@ import {
 import { DataGridScrollArea } from "@/components/reui/data-grid/data-grid-scroll-area";
 import { DataGridTable } from "@/components/reui/data-grid/data-grid-table";
 import type { PuasaSunnahScheduleDate } from "@/interfaces";
-import { formatToIndonesianDate } from "@/lib/helpers/format-to-indonesian-date";
 import { cn } from "@/lib/utils/cn";
+import { formatToIndonesianDate } from "@jadwal-sholat/core/dates";
 import { type ColumnDef, useTable } from "@tanstack/react-table";
 import { format, parseISO } from "date-fns";
 import { id } from "date-fns/locale";

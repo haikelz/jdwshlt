@@ -18,9 +18,9 @@ import { Toggle } from "@/components/ui/toggle";
 import { useFetch } from "@/hooks";
 import type { SuratProps } from "@/interfaces";
 import { env } from "@/lib/utils/public-env";
-import { DEFAULT_QORI, qoriOptions } from "@/lib/utils/qori-options";
 import useGlobalStore from "@/store";
 import { surahUrl } from "@jadwal-sholat/core/api";
+import { DEFAULT_QORI, qoriOptions } from "@jadwal-sholat/core/quran";
 import { ChevronLeft, Languages, Volume2 } from "lucide-react";
 import { type SubmitEvent, useId, useState } from "react";
 

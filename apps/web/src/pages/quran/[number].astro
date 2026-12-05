@@ -7,8 +7,8 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getData } from "@/lib/utils/get-data";
 import { breadcrumbJsonLd, toDescription } from "@/lib/utils/metadata";
 import { env } from "@/lib/utils/public-env";
-import { DEFAULT_QORI } from "@/lib/utils/qori-options";
 import { surahUrl } from "@jadwal-sholat/core/api";
+import { DEFAULT_QORI } from "@jadwal-sholat/core/quran";
 import type { GetStaticPaths } from "astro";
 
 export const getStaticPaths = (() =>

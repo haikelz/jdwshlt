@@ -1,4 +1,4 @@
-import { DEFAULT_QORI } from "@/lib/utils/qori-options";
+import { DEFAULT_QORI } from "@jadwal-sholat/core/quran";
 import type { OptionSliceProps } from "@/interfaces";
 import type { StateCreator } from "zustand";
 

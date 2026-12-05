@@ -3,8 +3,8 @@
 import { useFetch } from "@/hooks";
 import type { PuasaSunnahScheduleResponse } from "@/interfaces";
 import { findNextFast } from "@jadwal-sholat/core/puasa";
-import { formatToIndonesianDate } from "@/lib/helpers/format-to-indonesian-date";
 import { cn } from "@/lib/utils/cn";
+import { formatToIndonesianDate } from "@jadwal-sholat/core/dates";
 import useGlobalStore from "@/store";
 import { ChevronRight } from "lucide-react";
 import { useEffect } from "react";

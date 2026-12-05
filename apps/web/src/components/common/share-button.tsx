@@ -14,8 +14,8 @@ import {
   InputGroupButton,
   InputGroupInput,
 } from "@/components/ui/input-group";
-import { getShareLinks } from "@/lib/helpers/share-links";
 import { SITE_URL } from "@/lib/utils/metadata";
+import { getShareLinks } from "@jadwal-sholat/core/share";
 import { ArrowUpRight, Check, Copy, Share2 } from "lucide-react";
 import { useId, useRef, useState } from "react";
 import { toast } from "sonner";

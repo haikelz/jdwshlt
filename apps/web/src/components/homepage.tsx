@@ -38,9 +38,9 @@ import {
   formatSholatTime,
   getNextPrayer,
 } from "@/lib/helpers";
-import { getCurrentPrayer, type PrayerKey } from "@/lib/helpers/next-prayer";
 import { cn } from "@/lib/utils/cn";
-import { getDateParts } from "@/lib/utils/date-parts";
+import { getDateParts } from "@jadwal-sholat/core/dates";
+import { getCurrentPrayer, type PrayerKey } from "@jadwal-sholat/core/prayer";
 import useGlobalStore from "@/store";
 import { prayerMonthUrl } from "@jadwal-sholat/core/api";
 import { zonedNow } from "@jadwal-sholat/core/dates";
