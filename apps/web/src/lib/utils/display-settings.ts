@@ -42,4 +42,60 @@ export function applyDisplaySize(setting: DisplaySetting, size: DisplaySize) {
  * after each swap, and follows the system theme while "system" is chosen.
  * The "theme" key is the one next-themes used, so saved choices carry over.
  */
-export const DISPLAY_SETTINGS_SCRIPT = `(function(){var m=matchMedia("(prefers-color-scheme: dark)");function a(){var r=document.documentElement;try{var t=localStorage.getItem("theme")||"system";var d=t==="dark"||(t==="system"&&m.matches);r.classList.toggle("dark",d);r.style.colorScheme=d?"dark":"light";document.querySelectorAll('meta[name="theme-color"]').forEach(function(e){e.content=d?"#0a0a0a":"#ffffff"});["text-size","arabic-size"].forEach(function(k){var v=localStorage.getItem(k);if(v==="large"||v==="xlarge")r.setAttribute("data-"+k,v);else r.removeAttribute("data-"+k)})}catch(e){}}a();if(!window.__applyDisplay){window.__applyDisplay=a;document.addEventListener("astro:after-swap",a);m.addEventListener("change",a)}})()`;
+export const DISPLAY_SETTINGS_SCRIPT = `(function () {
+  var mediaQuery = matchMedia("(prefers-color-scheme: dark)");
+
+  function applyDisplay() {
+    var root = document.documentElement;
+
+    try {
+      var theme = localStorage.getItem("theme") || "system";
+      var isDark = theme === "dark" || (theme === "system" && mediaQuery.matches);
+
+      root.classList.toggle("dark", isDark);
+      root.style.colorScheme = isDark ? "dark" : "light";
+
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
+        meta.content = isDark ? "#0a0a0a" : "#ffffff";
+      });
+
+      ["text-size", "arabic-size"].forEach(function (setting) {
+        var value = localStorage.getItem(setting);
+        var attribute = "data-" + setting;
+
+        if (value === "large" || value === "xlarge") {
+          root.setAttribute(attribute, value);
+        } else {
+          root.removeAttribute(attribute);
+        }
+      });
+    } catch (error) {
+      // Keep the current display when browser storage is unavailable.
+    }
+  }
+
+  function syncDisplayBeforeSwap(event) {
+    var currentRoot = document.documentElement;
+    var nextRoot = event.newDocument.documentElement;
+
+    nextRoot.classList.toggle("dark", currentRoot.classList.contains("dark"));
+    nextRoot.style.colorScheme = currentRoot.style.colorScheme;
+
+    ["data-text-size", "data-arabic-size"].forEach(function (attribute) {
+      if (currentRoot.hasAttribute(attribute)) {
+        nextRoot.setAttribute(attribute, currentRoot.getAttribute(attribute));
+      } else {
+        nextRoot.removeAttribute(attribute);
+      }
+    });
+  }
+
+  applyDisplay();
+
+  if (!window.__applyDisplay) {
+    window.__applyDisplay = applyDisplay;
+    document.addEventListener("astro:before-swap", syncDisplayBeforeSwap);
+    document.addEventListener("astro:after-swap", applyDisplay);
+    mediaQuery.addEventListener("change", applyDisplay);
+  }
+})();`;
